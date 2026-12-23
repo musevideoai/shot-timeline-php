@@ -1,0 +1,10 @@
+{
+    "name": "musevideoai/shot-timeline",
+    "description": "Plan frame-accurate clip ranges with cuts and pairwise crossfades.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://muse-video.ai/",
+    "require": {"php": ">=8.1"},
+    "autoload": {"classmap": ["ShotTimeline.php"]},
+    "scripts": {"test": "php test.php"}
+}
